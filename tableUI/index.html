@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Store</title>
+    <link rel="stylesheet" href="style.css">
+     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+    <main>
+        <h1>Book Store</h1>
+        <div class="table-wrapper">
+        <table id="book-table">
+            <thead>
+                <tr>
+                    <th>S no.</th>
+                    <th>Title</th>
+                    <th>Price</th>
+                    <th>Purchase</th>
+                    <th>Quantity</th>
+                    <th>Value</th>
+
+                </tr>
+            </thead>
+            <tbody id="book-table-body">
+                <!-- Book rows will be dynamically inserted here -->
+            </tbody>
+        </table>
+        </div>
+        <div class="actions">
+            <button id="submit-btn">Submit</button>
+        </div>
+        <div id="bill-container" class="hidden">
+            <h2>Total Value: <span id="total-bill">0</span></h2>
+        </div>
+     </main>
+     </div>
+      <script src="script.js"></script>
+</body>
+</html>
