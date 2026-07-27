@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- 1. LOGIN PAGE -->
+  <div id="login-card" class="card">
+    <h2>Welcome Back</h2>
+    <form id="login-form">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Enter username" required>
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter password" required>
+      </div>
+      <button type="submit">Log In</button>
+    </form>
+  </div>
+
+  <!-- 2. SUBJECT SELECTION -->
+  <div id="subject-card" class="card hidden">
+    <h2>Select a Subject</h2>
+    <form id="subject-form">
+      <div class="form-group">
+        <label for="subject">Available Subjects</label>
+        <select id="subject" required>
+          <option value="">-- Pick a Subject --</option>
+          <option value="math">Mathematics</option>
+          <option value="science">General Science</option>
+        </select>
+      </div>
+      <button type="submit">Start Quiz</button>
+    </form>
+  </div>
+
+  <!-- 3. QUIZ INTERFACE -->
+  <div id="quiz-card" class="card hidden">
+    <div class="quiz-header">
+      <span id="question-tracker">Question 1/10</span>
+      <span class="timer" id="timer">Time: 20s</span>
+    </div>
+
+    <div class="question-text" id="question-text">Loading question...</div>
+
+    <form id="quiz-form">
+      <div class="options-list" id="options-container">
+        <!-- Radio choices populated via JS -->
+      </div>
+      <button type="submit" id="submit-btn">Submit Answer</button>
+    </form>
+  </div>
+
+  <!-- 4. RESULTS PAGE -->
+  <div id="result-card" class="card hidden" style="text-align: center;">
+    <h2>Quiz Completed!</h2>
+    <p>Your Final Score:</p>
+    <div class="result-score" id="final-score">0 / 10</div>
+    <div class="result-msg" id="result-message">Good Effort</div>
+    <button id="restart-btn">Try Again</button>
+  </div>
+
+</body>
+</html>
